@@ -1,4 +1,4 @@
-# New Exchanges
+# XChange and Arbitrader
 
 Arbitrader uses the [XChange](https://github.com/knowm/XChange) library to access the various exchanges. Not all exchanges support all the features Arbitrader requires, and not all of them have been added as dependencies to the project yet. If you want to try an exchange that isn't a dependency, please add it to `build.gradle` and try it out. If it works, please submit a pull request with your change so that others can benefit from it.
 
