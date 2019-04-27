@@ -1,4 +1,4 @@
-# Developing
+# Development Guide
 ## Compiling
 If you would like to make your own changes to Arbitrader, please start by forking the project and cloning your fork.
 
