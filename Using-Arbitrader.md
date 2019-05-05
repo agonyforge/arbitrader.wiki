@@ -1,10 +1,10 @@
-# Configuration File
+# Configuration
 
-Arbitrader uses a configuration file called `application.yaml`. There is an example file in the project, but you will need to fill in which exchanges you want to use, and some other parameters. When you run Arbitrader, just make sure the configuration file is in the directory you run the bot from, and the program should read it in. If no configuration can be found, you'll get an error saying Spring couldn't start up.
+Arbitrader uses a configuration file called `application.yaml`. There is an example file in the project named `application.example.yaml` that shows all the options and explains what they do. You will need to copy that file and fill in the configuration that you want. When you run Arbitrader the configuration file must be in the directory you run the bot from. If no configuration can be found you'll get an error saying Spring couldn't start up.
 
 # How to Run the Bot
 
-The easiest way to run Arbitrader is through [Docker](https://www.docker.com/get-started). If you don't already have it, go ahead and install Docker on your machine. This project includes a Docker Compose file, so you can get up and running in just a few steps:
+The easiest way to run Arbitrader is through [Docker](https://www.docker.com/get-started). If you don't already have it, go ahead and install Docker on your machine. This project includes a Docker Compose file so you can get up and running in just a few steps:
 
 1. Install Docker if necessary.
 1. Clone the project from GitHub.
@@ -23,6 +23,16 @@ PWD=C:\absolute\path\to\arbitrader\directory
 
 Adding the aforementioned configuration will set the `${PWD}` variable to the hard coded value that you picked.
 
-## The State File
+# Running Without Docker
+
+If you would rather run Arbitrader directly from the JAR file instead of using Docker you will need to compile the JAR yourself. Please see the [Development Guide](https://github.com/scionaltera/arbitrader/wiki/Development-Guide) to learn how to build the JAR. After it is built you can execute it like this, replacing `x.y.z` with the version number:
+
+```
+java -jar arbitrader-x.y.z-SNAPSHOT.jar
+```
+
+# Stopping and Restarting
 
 When Arbitrader enters a trade it will write a JSON file in `.arbitrader/arbitrader-state.json` with the details of that trade. If you need to restart the bot for any reason, such as to update to a newer version, it will read that file on startup and remember the open trades.
+
+To stop Arbitrader simply hit `Ctrl+C` and it will stop. If any trades were active they will be reloaded when you start it again the next time. Look for the log message as it starts up to be sure.
