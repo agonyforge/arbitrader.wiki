@@ -1,4 +1,9 @@
 # Development Guide
+## OS Differences
+In this guide, gradle commands all begin with `./gradlew`. That will work on OSX and Linux, but in Windows you will need to run `gradlew.bat` instead of the `gradlew` shell script. Just try it without the `./`. Everything else should work the same on any OS except where otherwise noted.
+
+Paths in this guide are specified as forward slashes (`/`), but of course on Windows you may need to use backslashes (`\`) instead.
+
 ## Compiling
 If you would like to make your own changes to Arbitrader, please start by forking the project and cloning your fork.
 
