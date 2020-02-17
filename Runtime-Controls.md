@@ -11,7 +11,7 @@ Please note that if there are other trade opportunities open at the time, the bo
 
 To make Arbitrader shut down whenever the current trade closes (or immediately if there is no active trade), create a file named `exit-when-idle` in the directory where Arbitrader is running.
 
-## Blackout Windows ([Being Tested](https://github.com/scionaltera/arbitrader/pull/122))
+## Blackout Windows
 
 Sometimes exchanges are down for planned maintenance, or you may not want it to trade for other reasons. You can do that by specifying Blackout Windows.
 
