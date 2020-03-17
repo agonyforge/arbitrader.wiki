@@ -7,7 +7,7 @@ Paths in this guide are specified as forward slashes (`/`), but of course on Win
 ## Versioning
 Arbitrader uses a three segment `x.y.z` style versioning scheme. `SNAPSHOT` versions are fluid and can have additional changes added to them until a higher version is created.
 
-Currently there is no fixed method for version bumps since the project is still in early stages of development, but it does generally follow some guidelines which are inspired by Semantic Versioning but do not follow it exactly.
+Currently there is no fixed method for version bumps since the project is still in early stages of development. It does generally follow some guidelines which are inspired by Semantic Versioning but do not follow it exactly.
 
 The `x` is a major version. There is no expectation that a later major version is backwards compatible with an earlier one. Major version 0 is to be considered a development version without a formal release schedule and without strict adherence to versioning standards.
 
