@@ -3,7 +3,7 @@
 ## Compiling
 If you would like to make your own changes to Arbitrader, please start by forking the project and cloning your fork.
 
-Arbitrader is a Java project and uses the Gradle wrapper. You just need to have a Java 8 JDK and Docker installed on your machine. Clone the project and run the following to compile it:
+Arbitrader is a Java project and uses the Gradle wrapper. You just need to have a Java 11 JDK and Docker installed on your machine. Clone the project and run the following to compile it:
 
 ```
 ./gradlew clean build
