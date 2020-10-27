@@ -20,6 +20,7 @@ When Arbitrader gets to major version 1 and higher, the project will adopt a mor
 
 ## Table of Contents
 1. [Using Arbitrader](https://github.com/scionaltera/arbitrader/wiki/Using-Arbitrader)
+1. [Recommended Configurations](https://github.com/scionaltera/arbitrader/wiki/Recommended-Exchange-Configurations)
 1. [Runtime Controls](https://github.com/scionaltera/arbitrader/wiki/Runtime-Controls)
 1. [Adding New Exchanges](https://github.com/scionaltera/arbitrader/wiki/Adding-New-Exchanges)
 1. [Development Guide](https://github.com/scionaltera/arbitrader/wiki/Development-Guide)
