@@ -18,7 +18,7 @@ tradingPairs:
   - BTC/USD
 margin: false
 fee: 0.0012
-feeComputation: ADDED
+feeComputation: ADDED # this feature is coming soon!
 ```
 
 # Cex.IO
@@ -92,6 +92,7 @@ tradingPairs:
 margin: false
 fee: 0.0008
 homeCurrency: USDC
+feeComputation: ADDED # this feature is coming soon!
 ```
 
 # Quoine / Liquid
