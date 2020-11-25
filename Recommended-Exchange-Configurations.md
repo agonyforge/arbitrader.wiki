@@ -6,6 +6,19 @@ These are not intended to be promotion of or a recommendation to use any particu
 If you have configuration that works for an exchange not already listed here and would like to contribute it, please open an issue here on GitHub or get in touch with ScionAltera on our [Discord](https://discord.gg/ZYmG3Nw). Please **never share** your API keys or passwords!
 
 ## Configuration Examples
+# Binance
+```
+exchangeClass: org.knowm.xchange.binance.BinanceExchange
+  apiKey: x
+  secretKey: x
+  tradingPairs:
+    - BTC/USD
+    - ETH/USD
+  margin: true
+  fee: 0.001
+  homeCurrency: USDC
+```
+
 # Bitflyer
 ```
 exchangeClass: org.knowm.xchange.bitflyer.BitflyerExchange
@@ -18,7 +31,6 @@ tradingPairs:
   - BTC/USD
 margin: false
 fee: 0.0012
-feeComputation: ADDED # this feature is coming soon!
 ```
 
 # Cex.IO
@@ -69,6 +81,8 @@ tradingPairs:
   - BTC/USD
 margin: false
 feeOverride: 0.0025
+tickerArguments: # workaround for a bug in XChange
+  - 1
 ```
 
 # Kraken
@@ -92,7 +106,6 @@ tradingPairs:
 margin: false
 fee: 0.0008
 homeCurrency: USDC
-feeComputation: ADDED # this feature is coming soon!
 ```
 
 # Quoine / Liquid
