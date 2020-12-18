@@ -1,6 +1,12 @@
 # Controlling Arbitrader at Runtime
 Arbitrader has some limited support for controlling it while it runs. To interact with the bot directly, you can create empty files with special names. The bot will detect the file, act on it, and delete it.
 
+If you run Arbitrader inside a Docker container, you will need to create the files *inside the Docker container* for Arbitrader to see them. You can do something like this to get a shell inside the container:
+
+```
+docker exec -it <container name> /bin/sh
+```
+
 ## Enter a New Trade
 
 To force Arbitrader to enter a trade even though the spread isn't good enough, create a file named `force-open` in the directory where Arbitrader is running. The content of the file should be as follows:
