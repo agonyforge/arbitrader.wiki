@@ -6,7 +6,7 @@ Arbitrader uses a configuration file called `application.yaml`. There is an exam
 
 The easiest way to run Arbitrader is through [Docker](https://www.docker.com/get-started). If you don't already have it, go ahead and install Docker on your machine. This project includes a Docker Compose file so you can get up and running in just a few steps:
 
-1. Install Docker if necessary.
+1. Install Docker if you don't have it already.
 1. Clone the project from GitHub.
 1. Create your `application.yaml` based on `application.example.yaml`.
 1. Run `docker-compose up` to start the bot.
