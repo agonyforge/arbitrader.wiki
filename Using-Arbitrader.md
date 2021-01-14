@@ -36,3 +36,5 @@ java -jar arbitrader-x.y.z-SNAPSHOT.jar
 When Arbitrader enters a trade it will write a JSON file in `.arbitrader/arbitrader-state.json` with the details of that trade. If you need to restart the bot for any reason, such as to update to a newer version, it will read that file on startup and remember the open trades.
 
 To stop Arbitrader simply hit `Ctrl+C` and it will stop. If any trades were active they will be reloaded when you start it again the next time. Look for the log message as it starts up to be sure.
+
+If something has gone wrong and you need to restart the bot due to an error, it may be necessary to delete `.arbitrader/arbitrader-state.json` and log into your exchanges to close any open positions manually. In general the bot will prefer to "fail fast" and exit rather than compounding any problems it faces by trying to fix them automatically. This is a deliberate design decision to avoid making things worse once we already know something is wrong.
