@@ -16,7 +16,7 @@ If you would like to run the build without running the tests, you can exclude th
 ```
 
 ## Running With Your Changes
-If it compiles successfully it will build an executable JAR file in `build/libs` as well as a Docker container named `scionaltera/arbitrader:latest`. There is a `docker-compose.yaml` in the project's main directory, so the easiest way to start it up is:
+If it compiles successfully it will build an executable JAR file in `build/libs` as well as a Docker container named `agonyforge/arbitrader:latest`. There is a `docker-compose.yaml` in the project's main directory, so the easiest way to start it up is:
 
 ```
 docker-compose up
