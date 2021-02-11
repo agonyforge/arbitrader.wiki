@@ -19,9 +19,9 @@ The `z` is a bugfix version. It typically gets incremented for minor changes, bu
 When Arbitrader gets to major version 1 and higher, the project will adopt a more formal versioning and release cycle. Rather than Semantic Versioning, which is intended for APIs, it is more likely that we will have a release cadence (e.g. once per quarter) where we tag a release off of the `master` branch with the next non-SNAPSHOT minor version number. Major versions would be incremented on the release cycle when non-compatible changes are included, and bugfixes could be released outside of the release cycle as needed.
 
 ## Table of Contents
-1. [Using Arbitrader](https://github.com/scionaltera/arbitrader/wiki/Using-Arbitrader)
-1. [Recommended Configurations](https://github.com/scionaltera/arbitrader/wiki/Recommended-Exchange-Configurations)
-1. [Runtime Controls](https://github.com/scionaltera/arbitrader/wiki/Runtime-Controls)
-1. [Adding New Exchanges](https://github.com/scionaltera/arbitrader/wiki/Adding-New-Exchanges)
-1. [Development Guide](https://github.com/scionaltera/arbitrader/wiki/Development-Guide)
-1. [Using XChange SNAPSHOTs](https://github.com/scionaltera/arbitrader/wiki/Using-XChange-SNAPSHOTs)
+1. [Using Arbitrader](https://github.com/agonyforge/arbitrader/wiki/Using-Arbitrader)
+1. [Recommended Configurations](https://github.com/agonyforge/arbitrader/wiki/Recommended-Exchange-Configurations)
+1. [Runtime Controls](https://github.com/agonyforge/arbitrader/wiki/Runtime-Controls)
+1. [Adding New Exchanges](https://github.com/agonyforge/arbitrader/wiki/Adding-New-Exchanges)
+1. [Development Guide](https://github.com/agonyforge/arbitrader/wiki/Development-Guide)
+1. [Using XChange SNAPSHOTs](https://github.com/agonyforge/arbitrader/wiki/Using-XChange-SNAPSHOTs)
