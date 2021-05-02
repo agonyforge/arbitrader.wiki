@@ -15,7 +15,8 @@ exchangeClass: org.knowm.xchange.binance.BinanceExchange
     - BTC/USD
     - ETH/USD
   margin: true
-  fee: 0.001
+  tradeFee: 0.001
+  marginFee: 0.00005
   homeCurrency: USDC
 ```
 
@@ -30,7 +31,7 @@ port: 443
 tradingPairs:
   - BTC/USD
 margin: false
-fee: 0.0012
+tradeFeeOverride: 0.0010
 feeComputation: CLIENT
 ```
 
@@ -43,7 +44,7 @@ secretKey: x
 tradingPairs:
   - BTC/USD
 margin: false
-feeOverride: 0.0016
+tradeFeeOverride: 0.0025
 ```
 
 # Cobinhood
@@ -53,7 +54,7 @@ apiKey: x
 tradingPairs:
   - BTC/USD
 margin: false
-fee: 0.0000
+tradeFee: 0.0000
 homeCurrency: USDT
 ```
 
@@ -70,7 +71,7 @@ ticker:
 tradingPairs:
   - BTC/USD
 margin: false
-fee: 0.0015
+tradeFeeOverride: 0.005
 ```
 
 # Gemini
@@ -81,7 +82,7 @@ secretKey: x
 tradingPairs:
   - BTC/USD
 margin: false
-feeOverride: 0.0025
+tradeFeeOverride: 0.0035
 tickerArguments: # workaround for a bug in XChange
   - 1
 ```
@@ -94,7 +95,8 @@ secretKey: x
 tradingPairs:
   - BTC/USD
 margin: true
-feeOverride: 0.0016
+compressedMessages: true
+tradeFeeOverride: 0.0016
 ```
 
 # Poloniex
@@ -105,7 +107,7 @@ secretKey: x
 tradingPairs:
   - BTC/USD
 margin: false
-fee: 0.0008
+tradeFee: 0.0008
 homeCurrency: USDC
 feeComputation: CLIENT
 ```
@@ -121,5 +123,5 @@ custom:
 tradingPairs:
   - BTC/USD
 margin: true
-fee: 0.0010
+tradeFee: 0.0010
 ```
