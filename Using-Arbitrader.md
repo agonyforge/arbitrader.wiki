@@ -31,6 +31,8 @@ If you would rather run Arbitrader directly from the JAR file instead of using D
 java -jar arbitrader-x.y.z-SNAPSHOT.jar
 ```
 
+Running it this way is the hard way and our ability to support you is much more limited. Trust us, Docker is much easier.
+
 # Stopping and Restarting
 
 When Arbitrader enters a trade it will write a JSON file in `.arbitrader/arbitrader-state.json` with the details of that trade. If you need to restart the bot for any reason, such as to update to a newer version, it will read that file on startup and remember the open trades.
